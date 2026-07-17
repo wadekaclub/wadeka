@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 560">
+<defs><filter id="w"><feTurbulence baseFrequency=".018" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter></defs>
+<g filter="url(#w)" stroke="#71513f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M82 40Q110 12 138 40L128 63Q154 80 153 125L158 449Q158 503 111 510Q64 503 64 449L69 125Q68 80 94 63Z" fill="#79c96e"/>
+<path d="M82 40Q99 48 110 28Q121 48 138 40" fill="#5b9b54"/>
+<g fill="#4e8f49" stroke="none"><circle cx="93" cy="174" r="4"/><circle cx="130" cy="205" r="4"/><circle cx="86" cy="254" r="4"/><circle cx="132" cy="301" r="4"/><circle cx="91" cy="357" r="4"/><circle cx="127" cy="410" r="4"/></g>
+<ellipse cx="89" cy="120" rx="27" ry="16" fill="#fff"/><ellipse cx="136" cy="120" rx="27" ry="16" fill="#fff"/><path d="M109 120h7"/><circle cx="91" cy="120" r="5" fill="#403932" stroke="none"/><circle cx="134" cy="120" r="5" fill="#403932" stroke="none"/>
+<path d="M106 151q8 7 16 0" fill="none"/>
+<path d="M66 230Q27 240 22 278" fill="none"/><path d="M157 230Q196 240 201 278" fill="none"/>
+<path d="M87 510v29M136 510v29"/><path d="M76 539h22M125 539h22"/>
+<path d="M78 335Q111 314 144 335V423Q111 405 78 423Z" fill="#fff8e9"/>
+<path d="M111 326v86M91 352q16 5 20 15M131 352q-16 5-20 15" fill="none"/>
+</g></svg>
